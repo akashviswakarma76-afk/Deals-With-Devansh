@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deals With Devansh | Purchase or Rent • Dwarka, Delhi</title>
+  <meta name="description" content="Deals With Devansh by Devansh Malik — Purchase or Rent premium properties in Dwarka, Delhi. Honest, transparent and reliable real estate deals." />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #050505;
+      --black-2: #0b0b0d;
+      --marble: #121214;
+      --gold: #d4af37;
+      --gold-light: #f7e08a;
+      --gold-dark: #9c7a1c;
+      --gold-glow: rgba(212, 175, 55, 0.35);
+      --text: #e8e6e1;
+      --muted: #a7a29a;
+      --gradient-gold: linear-gradient(135deg, #9c7a1c 0%, #d4af37 30%, #f7e08a 50%, #d4af37 70%, #8a6a15 100%);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', sans-serif; background: var(--black); color: var(--text); line-height: 1.7; overflow-x: hidden; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    ::selection { background: var(--gold); color: #000; }
+    ::-webkit-scrollbar { width: 9px; }
+    ::-webkit-scrollbar-track { background: #0a0a0a; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #9c7a1c, #d4af37, #f7e08a); border-radius: 10px; }
+
+    /* ============ WATERMARK ============ */
+    .watermark-section { position: relative; overflow: hidden; isolation: isolate; }
+    .watermark-section::before {
+      content: ""; position: absolute; inset: 0;
+      background-image: url('logo.png'); background-repeat: no-repeat; background-position: center center;
+      background-size: 65%; opacity: 0.07; filter: grayscale(0.2) brightness(1.1);
+      mix-blend-mode: screen; pointer-events: none; z-index: 0;
+    }
+    .watermark-section > * { position: relative; z-index: 1; }
+    .hero.watermark-section::before { background-size: 780px; background-position: center 55%; opacity: 0.09; animation: watermarkPulse 8s ease-in-out infinite; }
+    @keyframes watermarkPulse { 0%,100% { opacity:0.08; } 50% { opacity:0.14; } }
+    .about.watermark-section::before { background-position: right 5% center; background-size: 480px; opacity: 0.08; }
+    .services.watermark-section::before { background-position: center 60%; background-size: 560px; opacity: 0.06; }
+    .contact.watermark-section::before { background-position: center center; background-size: 420px; opacity: 0.05; }
+    .founder.watermark-section::before { background-position: left 8% center; background-size: 460px; opacity: 0.07; }
+    .why.watermark-section::before { background-position: center; background-size: 500px; opacity: 0.06; }
+    .listings.watermark-section::before { background-position: center; background-size: 600px; opacity: 0.05; }
+    .enquiry.watermark-section::before { background-position: center; background-size: 480px; opacity: 0.05; }
+
+    /* ============ CIRCULAR LOGO ============ */
+    .logo-circle {
+      position: relative; border-radius: 50%; overflow: hidden; background: #000;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 0 2px var(--gold), 0 0 0 4px rgba(212,175,55,0.25), 0 0 25px var(--gold-glow);
+    }
+    .logo-circle img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 50%;
+      transform: scale(1.42);
+    }
+
+    /* ============ SHIMMER ============ */
+    .shimmer {
+      background: linear-gradient(90deg, #9c7a1c 0%, #d4af37 20%, #f7e08a 40%, #d4af37 60%, #9c7a1c 80%, #d4af37 100%);
+      background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: shimmerMove 5s linear infinite;
+    }
+    @keyframes shimmerMove { to { background-position: 200% center; } }
+
+    /* ============ HEADER ============ */
+    header {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+      background: rgba(5, 5, 5, 0.82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25); padding: 10px 6%;
+      display: flex; align-items: center; justify-content: space-between; transition: 0.3s;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-logo { width: 56px; height: 56px; box-shadow: 0 0 0 2px var(--gold), 0 0 0 4px rgba(212,175,55,0.25), 0 0 22px var(--gold-glow); }
+    .brand-text {
+      font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 700; letter-spacing: 1px;
+      background: var(--gradient-gold); -webkit-background-clip: text; background-clip: text; color: transparent; line-height: 1.1;
+    }
+    .brand-text small { display: block; font-family: 'Montserrat', sans-serif; font-size: 0.55rem; letter-spacing: 3px; color: var(--muted); font-weight: 400; text-transform: uppercase; }
+    nav ul { list-style: none; display: flex; gap: 22px; }
+    nav a { font-size: 0.76rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text); opacity: 0.85; transition: 0.25s; position: relative; }
+    nav a::after { content: ""; position: absolute; left: 0; bottom: -6px; width: 0; height: 1.5px; background: var(--gold); transition: 0.3s; }
+    nav a:hover { opacity: 1; color: var(--gold-light); }
+    nav a:hover::after { width: 100%; }
+    .menu-btn { display: none; background: none; border: 1px solid var(--gold); color: var(--gold); font-size: 1.3rem; width: 42px; height: 42px; border-radius: 8px; cursor: pointer; }
+
+    /* ============ HERO ============ */
+    .hero {
+      min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 130px 6% 80px; position: relative; overflow: hidden;
+      background: radial-gradient(ellipse at 50% 20%, rgba(212,175,55,0.12), transparent 55%), radial-gradient(ellipse at 85% 90%, rgba(212,175,55,0.08), transparent 50%), #050505;
+    }
+    .hero-particles { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+    .particle { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 10px var(--gold), 0 0 20px var(--gold); animation: floatParticle 12s linear infinite; opacity: 0.6; }
+    @keyframes floatParticle { 0% { transform: translateY(100vh) scale(0); opacity: 0; } 10% { opacity: 0.7; } 90% { opacity: 0.7; } 100% { transform: translateY(-10vh) scale(1); opacity: 0; } }
+    .hero-ring { position: absolute; width: 640px; height: 640px; border-radius: 50%; border: 1px solid rgba(212,175,55,0.18); box-shadow: 0 0 120px rgba(212,175,55,0.12), inset 0 0 90px rgba(212,175,55,0.06); top: 50%; left: 50%; transform: translate(-50%, -50%); pointer-events: none; z-index: 1; }
+    .hero-ring::after { content: ""; position: absolute; inset: 45px; border-radius: 50%; border: 1px solid rgba(212,175,55,0.10); }
+    .hero-content { position: relative; z-index: 2; max-width: 840px; }
+    .hero-logo-wrap { position: relative; width: 200px; height: 200px; margin: 0 auto 30px; }
+    .hero-logo-wrap::before { content: ""; position: absolute; inset: -14px; border-radius: 50%; border: 1.5px dashed rgba(212,175,55,0.5); animation: rotateRing 25s linear infinite; }
+    @keyframes rotateRing { to { transform: rotate(360deg); } }
+    .hero-logo-wrap::after { content: ""; position: absolute; inset: -28px; border-radius: 50%; border: 1px solid rgba(212,175,55,0.2); box-shadow: 0 0 40px rgba(212,175,55,0.15); }
+    .hero-logo { width: 100%; height: 100%; animation: floatLogo 5s ease-in-out infinite; box-shadow: 0 0 0 3px var(--gold), 0 0 0 6px rgba(212,175,55,0.3), 0 0 50px var(--gold-glow), 0 0 100px rgba(212,175,55,0.25); }
+    @keyframes floatLogo { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .hero-tag { display: inline-block; font-size: 0.72rem; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; padding: 8px 22px; border: 1px solid rgba(212,175,55,0.45); border-radius: 40px; background: rgba(212,175,55,0.07); box-shadow: 0 0 20px rgba(212,175,55,0.15); }
+    .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.4rem, 6vw, 4.4rem); font-weight: 700; line-height: 1.15; margin-bottom: 20px; background: var(--gradient-gold); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmerMove 6s linear infinite; }
+    .hero p { font-size: 1.02rem; color: var(--muted); max-width: 600px; margin: 0 auto 36px; font-weight: 300; letter-spacing: 0.3px; }
+    .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 15px 38px; font-size: 0.8rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; border-radius: 4px; transition: 0.35s; cursor: pointer; position: relative; overflow: hidden; }
+    .btn-primary { background: var(--gradient-gold); color: #0a0a0a; box-shadow: 0 8px 28px rgba(212,175,55,0.38); }
+    .btn-primary::before { content: ""; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent); transition: 0.5s; }
+    .btn-primary:hover::before { left: 100%; }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 14px 40px rgba(212,175,55,0.6); }
+    .btn-outline { border: 1.5px solid var(--gold); color: var(--gold-light); background: transparent; }
+    .btn-outline:hover { background: rgba(212,175,55,0.14); color: var(--gold-light); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(212,175,55,0.2); }
+    .divider { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 44px auto 0; }
+    .divider span { width: 70px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+    .divider span:last-child { background: linear-gradient(90deg, var(--gold), transparent); }
+    .divider .diamond { width: 9px; height: 9px; background: var(--gold); transform: rotate(45deg); box-shadow: 0 0 14px var(--gold); }
+
+    /* ============ STATS ============ */
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1px; background: rgba(212,175,55,0.22); border-top: 1px solid rgba(212,175,55,0.22); border-bottom: 1px solid rgba(212,175,55,0.22); position: relative; z-index: 2; }
+    .stat { background: var(--black-2); padding: 42px 20px; text-align: center; transition: 0.35s; position: relative; overflow: hidden; }
+    .stat::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 50% 0%, rgba(212,175,55,0.12), transparent 70%); opacity: 0; transition: 0.35s; }
+    .stat:hover::before { opacity: 1; }
+    .stat:hover { background: #101012; }
+    .stat h3 { font-family: 'Cormorant Garamond', serif; font-size: 2.1rem; font-weight: 700; background: var(--gradient-gold); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 4px; }
+    .stat p { font-size: 0.7rem; letter-spacing: 2.5px; text-transform: uppercase; color: var(--muted); }
+
+    /* ============ SECTIONS ============ */
+    section { padding: 100px 6%; position: relative; }
+    .section-title { text-align: center; margin-bottom: 60px; }
+    .section-title .sub { font-size: 0.72rem; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 12px; }
+    .section-title h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.9rem, 4vw, 2.9rem); font-weight: 700; color: var(--text); margin-bottom: 14px; }
+    .section-title h2 span { background: var(--gradient-gold); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmerMove 6s linear infinite; }
+    .section-title p { color: var(--muted); font-weight: 300; max-width: 620px; margin: 0 auto; font-size: 0.96rem; }
+
+    /* ============ SERVICES ============ */
+    .services { background: var(--black); }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 26px; max-width: 1150px; margin: 0 auto; }
+    .card { background: linear-gradient(160deg, rgba(18,18,20,0.92) 0%, rgba(8,8,10,0.92) 100%); border: 1px solid rgba(212,175,55,0.18); border-radius: 12px; padding: 42px 32px; position: relative; transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1); overflow: hidden; backdrop-filter: blur(8px); }
+    .card::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 2px; background: var(--gradient-gold); transform: scaleX(0); transform-origin: left; transition: 0.45s; }
+    .card:hover { transform: translateY(-10px); border-color: rgba(212,175,55,0.55); box-shadow: 0 24px 60px rgba(0,0,0,0.65), 0 0 45px rgba(212,175,55,0.12); }
+    .card:hover::before { transform: scaleX(1); }
+    .card-icon { width: 66px; height: 66px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 24px; border-radius: 50%; background: rgba(212,175,55,0.09); border: 1px solid rgba(212,175,55,0.4); box-shadow: inset 0 0 20px rgba(212,175,55,0.1), 0 0 20px rgba(212,175,55,0.12); transition: 0.4s; }
+    .card:hover .card-icon { background: rgba(212,175,55,0.16); transform: scale(1.08) rotate(5deg); }
+    .card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; font-weight: 600; color: var(--gold-light); margin-bottom: 12px; }
+    .card p { color: var(--muted); font-size: 0.92rem; font-weight: 300; }
+
+    /* ============ LISTINGS ============ */
+    .listings { background: var(--black-2); border-top: 1px solid rgba(212,175,55,0.18); border-bottom: 1px solid rgba(212,175,55,0.18); }
+    .listing-sub-title { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; color: var(--gold-light); margin: 50px 0 24px; text-align: center; }
+    .listing-sub-title:first-of-type { margin-top: 0; }
+    .listing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; max-width: 1150px; margin: 0 auto; }
+    .listing-card {
+      background: linear-gradient(160deg, rgba(20,20,22,0.95), rgba(8,8,10,0.95));
+      border: 1px solid rgba(212,175,55,0.22); border-radius: 14px; padding: 28px 26px;
+      position: relative; transition: 0.35s; overflow: hidden;
+    }
+    .listing-card:hover { transform: translateY(-8px); border-color: rgba(212,175,55,0.55); box-shadow: 0 22px 55px rgba(0,0,0,0.6), 0 0 40px rgba(212,175,55,0.1); }
+    .listing-badge {
+      display: inline-block; font-size: 0.62rem; letter-spacing: 2px; text-transform: uppercase;
+      color: #0a0a0a; background: var(--gradient-gold); padding: 5px 12px; border-radius: 30px;
+      font-weight: 700; margin-bottom: 14px;
+    }
+    .listing-badge.rent { background: linear-gradient(135deg, #0f7a5a, #25d366); color: #fff; }
+    .listing-badge.commercial { background: linear-gradient(135deg, #7a5a0f, #d4af37); color: #0a0a0a; }
+    .listing-card h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; color: var(--gold-light); margin-bottom: 4px; }
+    .listing-loc { font-size: 0.8rem; color: var(--muted); letter-spacing: 1px; margin-bottom: 14px; }
+    .listing-price { font-size: 1.25rem; font-weight: 700; background: var(--gradient-gold); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 14px; }
+    .listing-price small { font-size: 0.7rem; color: var(--muted); font-weight: 400; }
+    .listing-desc { color: var(--muted); font-size: 0.86rem; font-weight: 300; margin-bottom: 18px; }
+    .listing-btn {
+      display: inline-block; font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--gold-light); border: 1px solid rgba(212,175,55,0.45);
+      padding: 9px 18px; border-radius: 30px; transition: 0.3s;
+    }
+    .listing-btn:hover { background: rgba(212,175,55,0.15); border-color: var(--gold); box-shadow: 0 0 20px rgba(212,175,55,0.25); }
+
+    /* ============ WHY ============ */
+    .why { background: var(--black); }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; max-width: 1100px; margin: 0 auto; }
+    .why-item { text-align: center; padding: 30px 20px; border-radius: 12px; border: 1px solid rgba(212,175,55,0.15); background: rgba(10,10,12,0.6); transition: 0.35s; }
+    .why-item:hover { border-color: rgba(212,175,55,0.5); transform: translateY(-6px); box-shadow: 0 14px 40px rgba(0,0,0,0.5); }
+    .why-icon { font-size: 2rem; margin-bottom: 14px; display: inline-flex; align-items: center; justify-content: center; width: 70px; height: 70px; border-radius: 50%; background: rgba(212,175,55,0.08); border: 1px solid rgba(212,175,55,0.35); }
+    .why-item h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--gold-light); margin-bottom: 8px; }
+    .why-item p { color: var(--muted); font-size: 0.88rem; font-weight: 300; }
+
+    /* ============ PROCESS ============ */
+    .process { background: var(--black-2); border-top: 1px solid rgba(212,175,55,0.15); border-bottom: 1px solid rgba(212,175,55,0.15); }
+    .process-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; max-width: 1050px; margin: 0 auto; }
+    .step { text-align: center; padding: 34px 22px; background: linear-gradient(160deg, rgba(18,18,20,0.9), rgba(7,7,7,0.9)); border: 1px solid rgba(212,175,55,0.2); border-radius: 12px; position: relative; transition: 0.35s; }
+    .step:hover { border-color: var(--gold); transform: translateY(-6px); box-shadow: 0 0 40px rgba(212,175,55,0.12); }
+    .step-num { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 700; background: var(--gradient-gold); -webkit-background-clip: text; background-clip: text; color: transparent; line-height: 1; margin-bottom: 10px; }
+    .step h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: var(--gold-light); margin-bottom: 8px; }
+    .step p { color: var(--muted); font-size: 0.88rem; font-weight: 300; }
+
+    /* ============ FOUNDER ============ */
+    .founder { background: radial-gradient(ellipse at 80% 30%, rgba(212,175,55,0.08), transparent 55%), linear-gradient(180deg, #050505 0%, #0b0b0d 50%, #050505 100%); border-top: 1px solid rgba(212,175,55,0.18); border-bottom: 1px solid rgba(212,175,55,0.18); }
+    .founder-wrap { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }
+    .founder-visual { flex: 1 1 300px; display: flex; justify-content: center; }
+    .founder-logo-wrap { position: relative; width: 260px; height: 260px; }
+    .founder-logo-wrap::before { content: ""; position: absolute; inset: -12px; border-radius: 50%; border: 1.5px dashed rgba(212,175,55,0.5); animation: rotateRing 30s linear infinite reverse; }
+    .founder-logo-wrap::after { content: ""; position: absolute; inset: -26px; border-radius: 50%; border: 1px solid rgba(212,175,55,0.22); box-shadow: 0 0 30px rgba(212,175,55,0.12); }
+    .founder-logo { width: 100%; height: 100%; box-shadow: 0 0 0 3px var(--gold), 0 0 0 6px rgba(212,175,55,0.3), 0 0 45px var(--gold-glow); }
+    .founder-info { flex: 1 1 340px; }
+    .founder-info .sub { font-size: 0.72rem; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 10px; }
+    .founder-info h2 { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; margin-bottom: 6px; color: var(--text); }
+    .founder-info h2 span { background: var(--gradient-gold); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmerMove 6s linear infinite; }
+    .founder-role { font-size: 0.85rem; letter-spacing: 3px; text-transform: uppercase; color: var(--gold-light); margin-bottom: 20px; font-weight: 500; }
+    .founder-signature { font-family: 'Great Vibes', cursive; font-size: 2.6rem; color: var(--gold-light); margin: 8px 0 18px; text-shadow: 0 0 25px rgba(212,175,55,0.4); line-height: 1; }
+    .founder-info p { color: var(--muted); font-weight: 300; margin-bottom: 14px; font-size: 0.95rem; }
+    .founder-quote { border-left: 2px solid var(--gold); padding: 6px 0 6px 18px; margin: 22px 0; font-style: italic; color: var(--gold-light); font-size: 0.95rem; background: rgba(212,175,55,0.04); border-radius: 0 6px 6px 0; }
+    .founder-contact-mini { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
+    .founder-contact-mini a { display: inline-flex; align-items: center; gap: 8px; font-size: 0.83rem; color: var(--text); padding: 10px 18px; border: 1px solid rgba(212,175,55,0.35); border-radius: 40px; background: rgba(212,175,55,0.05); transition: 0.3s; }
+    .founder-contact-mini a:hover { border-color: var(--gold); background: rgba(212,175,55,0.15); box-shadow: 0 0 20px rgba(212,175,55,0.25); transform: translateY(-2px); }
+
+    /* ============ ABOUT ============ */
+    .about { background: radial-gradient(ellipse at 15% 50%, rgba(212,175,55,0.06), transparent 55%), var(--black); }
+    .about-wrap { display: flex; flex-wrap: wrap; gap: 60px; align-items: center; max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }
+    .about-text { flex: 1 1 340px; }
+    .about-text .sub { font-size: 0.72rem; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 10px; }
+    .about-text h2 { font-family: 'Cormorant Garamond', serif; font-size: 2.3rem; margin-bottom: 18px; color: var(--text); }
+    .about-text h2 span { background: var(--gradient-gold); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .about-text p { color: var(--muted); font-weight: 300; margin-bottom: 14px; font-size: 0.95rem; }
+    .about-points { list-style: none; margin-top: 24px; }
+    .about-points li { margin-bottom: 12px; padding-left: 30px; position: relative; color: var(--text); font-size: 0.93rem; }
+    .about-points li::before { content: "✦"; position: absolute; left: 0; color: var(--gold); font-size: 0.9rem; }
+    .about-card { flex: 1 1 300px; background: linear-gradient(160deg, rgba(19,19,21,0.95), rgba(7,7,7,0.95)); border: 1px solid rgba(212,175,55,0.4); border-radius: 14px; padding: 44px 34px; text-align: center; position: relative; box-shadow: 0 0 60px rgba(212,175,55,0.1); backdrop-filter: blur(8px); }
+    .about-card::after { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(212,175,55,0.15); border-radius: 9px; pointer-events: none; }
+    .about-card .mini-logo { width: 110px; height: 110px; margin: 0 auto 22px; box-shadow: 0 0 0 2px var(--gold), 0 0 0 4px rgba(212,175,55,0.25), 0 0 28px var(--gold-glow); }
+    .about-card h3 { font-family: 'Cormorant Garamond', serif; color: var(--gold-light); font-size: 1.6rem; margin-bottom: 10px; }
+    .about-card p { color: var(--muted); font-size: 0.88rem; margin-bottom: 26px; font-weight: 300; }
+
+    /* ============ ENQUIRY FORM ============ */
+    .enquiry { background: var(--black); border-top: 1px solid rgba(212,175,55,0.18); }
+    .enquiry-wrap { max-width: 760px; margin: 0 auto; background: linear-gradient(160deg, rgba(18,18,20,0.95), rgba(7,7,7,0.95)); border: 1px solid rgba(212,175,55,0.35); border-radius: 16px; padding: 46px 40px; box-shadow: 0 0 60px rgba(212,175,55,0.1); position: relative; }
+    .enquiry-wrap::after { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(212,175,55,0.12); border-radius: 10px; pointer-events: none; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 18px; }
+    .form-group { display: flex; flex-direction: column; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-group label { font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .form-group input, .form-group select, .form-group textarea {
+      background: rgba(5,5,5,0.8); border: 1px solid rgba(212,175,55,0.3); border-radius: 8px;
+      padding: 13px 15px; color: var(--text); font-family: 'Montserrat', sans-serif; font-size: 0.9rem;
+      transition: 0.3s; outline: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--gold); box-shadow: 0 0 0 3px rgba(212,175,55,0.15);
+    }
+    .form-group input::placeholder, .form-group textarea::placeholder { color: #6b665e; }
+    .form-group select option, .form-group select optgroup { background: #0b0b0d; color: var(--text); }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+
+    /* Purchase/Rent toggle */
+    .purpose-toggle { display: flex; gap: 14px; margin-bottom: 6px; }
+    .purpose-toggle input[type="radio"] { display: none; }
+    .purpose-toggle label {
+      flex: 1; text-align: center; padding: 16px 12px; border: 1.5px solid rgba(212,175,55,0.35);
+      border-radius: 10px; cursor: pointer; font-size: 0.85rem; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--muted); transition: 0.35s; margin: 0;
+      background: rgba(5,5,5,0.6); font-weight: 600;
+      display: flex; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .purpose-toggle label .t-icon { font-size: 1.5rem; }
+    .purpose-toggle input[type="radio"]:checked + label {
+      background: var(--gradient-gold); color: #0a0a0a; border-color: var(--gold);
+      box-shadow: 0 0 28px rgba(212,175,55,0.4); font-weight: 700;
+      transform: translateY(-2px);
+    }
+
+    /* Society box */
+    .society-box { display: block; margin-top: 6px; }
+    .society-box-inner {
+      border: 1.5px solid rgba(212,175,55,0.35);
+      border-radius: 12px;
+      padding: 20px;
+      background: rgba(5,5,5,0.6);
+      position: relative;
+    }
+    .society-box-inner .box-title {
+      font-size: 0.75rem; letter-spacing: 2.5px; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 14px; display: flex; align-items: center; gap: 8px;
+    }
+    .society-box-inner .box-title::before { content: "🏢"; font-size: 1rem; }
+
+    .society-search {
+      width: 100%; margin-bottom: 10px;
+      background: rgba(5,5,5,0.9); border: 1px solid rgba(212,175,55,0.25); border-radius: 8px;
+      padding: 12px 14px; color: var(--text); font-family: 'Montserrat', sans-serif; font-size: 0.85rem;
+      outline: none; transition: 0.3s;
+    }
+    .society-search:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(212,175,55,0.15); }
+    .society-search::placeholder { color: #6b665e; }
+    #society { width: 100%; }
+
+    .back-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 12px; font-size: 0.72rem; letter-spacing: 1.5px;
+      text-transform: uppercase; color: var(--gold-light);
+      border: 1px solid rgba(212,175,55,0.4); background: transparent;
+      padding: 9px 18px; border-radius: 30px; cursor: pointer;
+      transition: 0.3s; font-family: 'Montserrat', sans-serif;
+    }
+    .back-btn:hover { background: rgba(212,175,55,0.15); border-color: var(--gold); }
+
+    .selected-society {
+      margin-top: 12px; padding: 12px 16px;
+      background: rgba(212,175,55,0.08); border: 1px solid rgba(212,175,55,0.35);
+      border-radius: 8px; font-size: 0.85rem; color: var(--gold-light);
+      display: none;
+    }
+    .selected-society.show { display: block; }
+    .selected-society strong { color: var(--gold); }
+
+    .auto-loc-note { font-size: 0.72rem; color: var(--gold-light); margin-top: 6px; display: none; }
+    .auto-loc-note.show { display: block; }
+
+    .form-submit { width: 100%; margin-top: 8px; padding: 16px; font-size: 0.82rem; }
+    .form-note { font-size: 0.75rem; color: var(--muted); text-align: center; margin-top: 14px; font-weight: 300; }
+
+    .form-success {
+      display: none;
+      margin-top: 16px; padding: 14px 18px;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(37, 211, 102, 0.5);
+      border-radius: 10px;
+      color: #7dffb0;
+      font-size: 0.85rem;
+      text-align: center;
+      font-weight: 500;
+    }
+    .form-success.show { display: block; animation: fadeIn 0.4s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* ============ CONTACT ============ */
+    .contact { background: var(--black-2); }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; max-width: 1040px; margin: 0 auto; }
+    .contact-card { background: rgba(11,11,13,0.88); border: 1px solid rgba(212,175,55,0.22); border-radius: 12px; padding: 38px 24px; text-align: center; transition: 0.35s; backdrop-filter: blur(8px); position: relative; overflow: hidden; }
+    .contact-card::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%) scaleX(0); width: 70%; height: 1.5px; background: var(--gradient-gold); transition: 0.4s; }
+    .contact-card:hover::before { transform: translateX(-50%) scaleX(1); }
+    .contact-card:hover { border-color: var(--gold); box-shadow: 0 0 40px rgba(212,175,55,0.18); transform: translateY(-6px); }
+    .contact-card .icon { font-size: 1.6rem; margin-bottom: 14px; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; border-radius: 50%; background: rgba(212,175,55,0.08); border: 1px solid rgba(212,175,55,0.4); box-shadow: 0 0 18px rgba(212,175,55,0.12); transition: 0.35s; }
+    .contact-card:hover .icon { background: rgba(212,175,55,0.18); transform: scale(1.1); }
+    .contact-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: var(--gold-light); margin-bottom: 6px; }
+    .contact-card p, .contact-card a { color: var(--muted); font-size: 0.9rem; transition: 0.25s; word-break: break-word; }
+    .contact-card a:hover { color: var(--gold); }
+
+    /* ============ FOOTER ============ */
+    footer { background: #020202; border-top: 1px solid rgba(212,175,55,0.25); padding: 50px 6% 30px; text-align: center; position: relative; overflow: hidden; }
+    footer::before { content: ""; position: absolute; inset: 0; background-image: url('logo.png'); background-repeat: no-repeat; background-position: center center; background-size: 260px; opacity: 0.05; mix-blend-mode: screen; pointer-events: none; }
+    footer > * { position: relative; z-index: 1; }
+    .footer-logo { width: 90px; height: 90px; margin: 0 auto 18px; box-shadow: 0 0 0 2px var(--gold), 0 0 0 4px rgba(212,175,55,0.25), 0 0 28px var(--gold-glow); }
+    .footer-name { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; letter-spacing: 1px; background: var(--gradient-gold); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 6px; }
+    .footer-founder { font-size: 0.82rem; color: var(--gold-light); letter-spacing: 2px; margin-bottom: 6px; }
+    .footer-tag { font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+    .footer-email { font-size: 0.85rem; color: var(--muted); margin-bottom: 20px; display: inline-block; transition: 0.25s; }
+    .footer-email:hover { color: var(--gold); }
+    .footer-bottom { font-size: 0.78rem; color: #6b665e; padding-top: 20px; border-top: 1px solid rgba(212,175,55,0.12); }
+    .footer-bottom span { color: var(--gold); }
+
+    /* ============ WHATSAPP ============ */
+    .whatsapp-float { position: fixed; bottom: 26px; right: 26px; z-index: 999; width: 58px; height: 58px; border-radius: 50%; background: linear-gradient(135deg, #25d366, #128c7e); display: flex; align-items: center; justify-content: center; font-size: 1.7rem; color: #fff; box-shadow: 0 8px 26px rgba(37,211,102,0.5); transition: 0.3s; animation: whatsappPulse 2.5s ease-in-out infinite; }
+    .whatsapp-float:hover { transform: scale(1.12) translateY(-3px); }
+    @keyframes whatsappPulse { 0%,100% { box-shadow: 0 8px 26px rgba(37,211,102,0.5), 0 0 0 0 rgba(37,211,102,0.4); } 50% { box-shadow: 0 8px 26px rgba(37,211,102,0.5), 0 0 0 12px rgba(37,211,102,0); } }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 820px) {
+      nav ul { display: none; flex-direction: column; gap: 0; position: absolute; top: 76px; right: 6%; width: 220px; background: #0b0b0d; border: 1px solid rgba(212,175,55,0.3); border-radius: 10px; padding: 10px 0; box-shadow: 0 20px 50px rgba(0,0,0,0.8); }
+      nav ul.show { display: flex; }
+      nav ul li { padding: 12px 22px; }
+      .menu-btn { display: block; }
+      .hero-ring { width: 380px; height: 380px; }
+      .hero-logo-wrap { width: 160px; height: 160px; }
+      .brand-logo { width: 46px; height: 46px; }
+      .brand-text { font-size: 1.1rem; }
+      section { padding: 70px 6%; }
+      .watermark-section::before { background-size: 90%; opacity: 0.06; }
+      .hero.watermark-section::before { background-size: 95%; }
+      .about.watermark-section::before { background-size: 70%; }
+      .founder.watermark-section::before { background-size: 80%; }
+      .founder-logo-wrap { width: 200px; height: 200px; }
+      .founder-signature { font-size: 2.1rem; }
+      .founder-info h2 { font-size: 2rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .enquiry-wrap { padding: 34px 24px; }
+      .purpose-toggle { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="brand">
+      <div class="logo-circle brand-logo">
+        <img src="logo.png" alt="Deals With Devansh Logo" onerror="this.style.display='none'; this.parentNode.innerHTML='<span style=&quot;color:#d4af37;font-family:Cormorant Garamond,serif;font-weight:700;font-size:1.3rem;&quot;>DD</span>'">
+      </div>
+      <div class="brand-text">
+        Deals With Devansh
+        <small>Purchase &amp; Rent • Dwarka</small>
+      </div>
+    </div>
+
+    <nav>
+      <ul id="menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#listings">Properties</a></li>
+        <li><a href="#founder">Founder</a></li>
+        <li><a href="#enquiry">Enquiry</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="menu-btn" onclick="document.getElementById('menu').classList.toggle('show')">☰</button>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <div class="hero watermark-section">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-ring"></div>
+
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <div class="logo-circle hero-logo">
+          <img src="logo.png" alt="Deals With Devansh" onerror="this.style.display='none'; this.parentNode.innerHTML='<span style=&quot;color:#d4af37;font-family:Cormorant Garamond,serif;font-weight:700;font-size:3rem;&quot;>DD</span>'">
+        </div>
+      </div>
+
+      <span class="hero-tag">Dwarka, New Delhi • Purchase or Rent</span>
+
+      <h1>Purchase or Rent —<br>Premium Properties in Dwarka</h1>
+
+      <p>Independent floors, commercial halls aur luxury residences across Dwarka sectors — serious buyers aur tenants ke liye curated deals. Honest guidance, verified properties, no hidden charges.</p>
+
+      <div class="hero-buttons">
+        <a href="#enquiry" class="btn btn-primary">Tell Us What You Need</a>
+        <a href="#listings" class="btn btn-outline">View Properties</a>
+      </div>
+
+      <div class="divider">
+        <span></span><div class="diamond"></div><span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= STATS ================= -->
+  <div class="stats">
+    <div class="stat"><h3>26</h3><p>Sectors</p></div>
+    <div class="stat"><h3>₹30 L</h3><p>Purchase From</p></div>
+    <div class="stat"><h3>₹10k</h3><p>Rent From</p></div>
+    <div class="stat"><h3>100%</h3><p>Honest Guidance</p></div>
+  </div>
+
+  <!-- ================= SERVICES ================= -->
+  <section id="services" class="services watermark-section">
+    <div class="section-title">
+      <span class="sub">What I Offer</span>
+      <h2>Premium <span>Purchase &amp; Rent</span> Services</h2>
+      <p>Dwarka Delhi me har tarah ki property requirement ke liye trusted solutions.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🏠</div>
+        <h3>Property Rent</h3>
+        <p>Dwarka me 1BHK, 2BHK, 3BHK flats, builder floors aur commercial spaces on rent — verified owners, clear agreements, zero hassle.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔑</div>
+        <h3>Property Purchase</h3>
+        <p>Purchase ya sell karein — flats, plots, builder floors aur commercial properties. Sahi price, clear title aur fast documentation ke saath.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📊</div>
+        <h3>Investment Advice</h3>
+        <p>Dwarka aur Delhi NCR me kahan invest karein, kab karein aur kitna return milega — data-backed, practical guidance.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📄</div>
+        <h3>Documentation Support</h3>
+        <p>Agreement, registry, NOC, loan paperwork — har legal step me full support taaki aapka deal safe aur smooth rahe.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LISTINGS ================= -->
+  <section id="listings" class="listings watermark-section">
+    <div class="section-title">
+      <span class="sub">Featured Properties</span>
+      <h2>Purchase or <span>Rent</span> in Dwarka</h2>
+      <p>Dwarka ke different sectors me premium residential floors, commercial halls aur luxury residences.</p>
+    </div>
+
+    <!-- FOR PURCHASE -->
+    <h3 class="listing-sub-title">Properties for Purchase in Dwarka</h3>
+    <div class="listing-grid">
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 17 · Premium Floors</h4>
+        <div class="listing-loc">Spine Enclave, Dwarka</div>
+        <div class="listing-price">₹4.60 – 6.60 Cr</div>
+        <div class="listing-desc">Luxury independent floors with premium finishes, park facing, gated society.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 25 · Bharthal</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹1.75 – 2.10 Cr</div>
+        <div class="listing-desc">New bookings, spacious floors with modern amenities and easy connectivity.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge commercial">Commercial</span>
+        <h4>Sector 12 · Commercial Halls &amp; Offices</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹3.25 – 7.25 Cr</div>
+        <div class="listing-desc">Commercial halls and office spaces in prime Dwarka location — high footfall.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 13 · Premium Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹8.00 Cr</div>
+        <div class="listing-desc">Ultra-premium floor with spacious layout, modern interiors and prime location.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 16B · Independent Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹2.40 – 2.90 Cr</div>
+        <div class="listing-desc">Well-connected independent floors near metro, schools and market.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 19 · Builder Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹1.90 – 2.30 Cr</div>
+        <div class="listing-desc">Spacious builder floors in a peaceful residential pocket with parking.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 10 · Residential Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹1.60 – 2.00 Cr</div>
+        <div class="listing-desc">Affordable premium floors with good connectivity and daily needs nearby.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 22 · Luxury Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹3.10 – 3.80 Cr</div>
+        <div class="listing-desc">Luxury floors with modern design, wide roads and premium locality.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 21 · Premium Residence</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹3.40 – 4.20 Cr</div>
+        <div class="listing-desc">Premium residences near metro and airport connectivity with gated security.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 9 · Builder Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹1.80 – 2.20 Cr</div>
+        <div class="listing-desc">Family-friendly builder floors with easy access to schools and market.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 14 · Independent Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹2.20 – 2.70 Cr</div>
+        <div class="listing-desc">Well-built independent floors in a prime sector with good rental demand.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge">For Purchase</span>
+        <h4>Sector 11 · Residential Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹2.00 – 2.50 Cr</div>
+        <div class="listing-desc">Comfortable residential floors with parks, schools and market nearby.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+    </div>
+
+    <!-- FOR RENT -->
+    <h3 class="listing-sub-title">Properties for Rent in Dwarka</h3>
+    <div class="listing-grid">
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 17 · 4 BHK Floor</h4>
+        <div class="listing-loc">Spine Enclave, Dwarka</div>
+        <div class="listing-price">₹85,000 <small>/month</small></div>
+        <div class="listing-desc">Spacious 4 BHK independent floor with modular kitchen and parking.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 8 · 3 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹45,000 <small>/month</small></div>
+        <div class="listing-desc">Well-maintained 3 BHK floor in a peaceful sector, close to metro.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge commercial">Commercial Rent</span>
+        <h4>Sector 12 · Office Space</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹1.20 Lakh <small>/month</small></div>
+        <div class="listing-desc">Ready-to-move office space with excellent frontage and connectivity.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 23 · 3 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹55,000 <small>/month</small></div>
+        <div class="listing-desc">Semi-furnished 3 BHK floor with modern amenities and parking.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 14 · 2 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹32,000 <small>/month</small></div>
+        <div class="listing-desc">Bright 2 BHK floor with easy access to metro and market.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 16A · 3 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹48,000 <small>/month</small></div>
+        <div class="listing-desc">Family-friendly 3 BHK with parking, park view and good security.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 19 · 2 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹28,000 <small>/month</small></div>
+        <div class="listing-desc">Well-lit 2 BHK floor in a calm residential area with parking.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 6 · 1 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹18,000 <small>/month</small></div>
+        <div class="listing-desc">Compact 1 BHK ideal for singles and couples, close to metro.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 4 · 2 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹26,000 <small>/month</small></div>
+        <div class="listing-desc">Comfortable 2 BHK with parking in a well-connected sector.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 7 · 3 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹42,000 <small>/month</small></div>
+        <div class="listing-desc">Spacious 3 BHK near metro and market with good ventilation.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 18 · 3 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹50,000 <small>/month</small></div>
+        <div class="listing-desc">Premium 3 BHK floor with modern amenities and parking.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+      <div class="listing-card">
+        <span class="listing-badge rent">For Rent</span>
+        <h4>Sector 13 · 2 BHK Floor</h4>
+        <div class="listing-loc">Dwarka</div>
+        <div class="listing-price">₹30,000 <small>/month</small></div>
+        <div class="listing-desc">Well-maintained 2 BHK in a prime sector with easy connectivity.</div>
+        <a href="#enquiry" class="listing-btn">Enquire Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY ================= -->
+  <section id="why" class="why watermark-section">
+    <div class="section-title">
+      <span class="sub">Why Choose Us</span>
+      <h2>Trust, <span>Transparency</span> &amp; Results</h2>
+      <p>Har client ke saath ek hi promise — honest advice aur best deal.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item"><div class="why-icon">✅</div><h4>Verified Properties</h4><p>Har property verified — clear title aur genuine owner ke saath.</p></div>
+      <div class="why-item"><div class="why-icon">🤝</div><h4>Direct Owner Deals</h4><p>Direct owner se deal — no middleman, no hidden charges.</p></div>
+      <div class="why-item"><div class="why-icon">📍</div><h4>Site Visit Assistance</h4><p>Property visit ke liye full support aur guidance.</p></div>
+      <div class="why-item"><div class="why-icon">⚡</div><h4>No Hidden Charges</h4><p>Jo bola wahi — transparent pricing, koi surprise nahi.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="process watermark-section">
+    <div class="section-title">
+      <span class="sub">How It Works</span>
+      <h2>Simple <span>3-Step</span> Process</h2>
+      <p>Purchase ya Rent — sirf 3 easy steps me apna deal complete karein.</p>
+    </div>
+    <div class="process-grid">
+      <div class="step"><div class="step-num">01</div><h4>Share Requirement</h4><p>Apni zaroorat batayein — budget, location aur property type (Purchase ya Rent).</p></div>
+      <div class="step"><div class="step-num">02</div><h4>Get Curated Options</h4><p>Main aapke liye best verified options shortlist karke dikhaunga.</p></div>
+      <div class="step"><div class="step-num">03</div><h4>Visit &amp; Deal Done</h4><p>Property visit karein, documentation complete karein — deal done! 🎉</p></div>
+    </div>
+  </section>
+
+  <!-- ================= FOUNDER ================= -->
+  <section class="founder watermark-section" id="founder">
+    <div class="founder-wrap">
+      <div class="founder-visual">
+        <div class="founder-logo-wrap">
+          <div class="logo-circle founder-logo">
+            <img src="logo.png" alt="Deals With Devansh" onerror="this.style.display='none'; this.parentNode.innerHTML='<span style=&quot;color:#d4af37;font-family:Cormorant Garamond,serif;font-weight:700;font-size:4rem;&quot;>DD</span>'">
+          </div>
+        </div>
+      </div>
+      <div class="founder-info">
+        <span class="sub">Meet the Founder</span>
+        <h2><span>Devansh Malik</span></h2>
+        <div class="founder-role">Founder &amp; Real Estate Consultant</div>
+        <div class="founder-signature">Devansh Malik</div>
+        <p>Dwarka Delhi me families aur investors ke liye smart property decisions lena hi mera mission hai. Deep market knowledge aur transparent approach ke saath, maine <strong style="color: var(--gold-light);">Deals With Devansh</strong> ko ek hi value par khada kiya hai — <em>trust</em>.</p>
+        <div class="founder-quote">"Real estate sirf property ka sauda nahi hai — ye logon ke sapno aur honest decisions ki baat hai."</div>
+        <div class="founder-contact-mini">
+          <a href="mailto:dealswithdevansh@gmail.com">✉️ dealswithdevansh@gmail.com</a>
+          <a href="tel:7065754848">📞 70657 54848</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about watermark-section" id="about">
+    <div class="about-wrap">
+      <div class="about-text">
+        <span class="sub">About Us</span>
+        <h2>Built on <span>Trust</span>, Backed by Knowledge</h2>
+        <p>Deals With Devansh ek simple belief par bana hai — real estate ka har sauda transparent, informed aur smart hona chahiye.</p>
+        <p>Dwarka Delhi me Purchase aur Rent ke liye main aapko sahi property, sahi price aur sahi guidance deta hoon — taaki aapko kabhi pachtana na pade.</p>
+        <ul class="about-points">
+          <li>Honest &amp; clear communication</li>
+          <li>Reliable, verified deals</li>
+          <li>Deep Dwarka &amp; Delhi NCR market knowledge</li>
+          <li>Investor-first mindset</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <div class="logo-circle mini-logo">
+          <img src="logo.png" alt="Deals With Devansh" onerror="this.style.display='none'; this.parentNode.innerHTML='<span style=&quot;color:#d4af37;font-family:Cormorant Garamond,serif;font-weight:700;font-size:2rem;&quot;>DD</span>'">
+        </div>
+        <h3>Let's Talk</h3>
+        <p>Property Purchase ya Rent ke liye ready hain? Directly contact karein.</p>
+        <a href="tel:7065754848" class="btn btn-primary">📞 70657 54848</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ENQUIRY FORM ================= -->
+  <section id="enquiry" class="enquiry watermark-section">
+    <div class="section-title">
+      <span class="sub">Get in Touch</span>
+      <h2>Tell Us <span>What You Need</span></h2>
+      <p>Dwarka me Purchase ya Rent ke liye apna requirement batayein — pehle Purchase ya Rent choose karein, phir society aur budget select karein. Society select karte hi Location auto-fill ho jayegi.</p>
+    </div>
+
+    <div class="enquiry-wrap">
+      <form id="enquiryForm">
+
+        <!-- STEP 1: PURCHASE ya RENT -->
+        <div class="form-row">
+          <div class="form-group full">
+            <label>Step 1 — Aap kya chahte hain? *</label>
+            <div class="purpose-toggle">
+              <input type="radio" id="purchase" name="purpose" value="Purchase" checked />
+              <label for="purchase">
+                <span class="t-icon">🔑</span>
+                Purchase
+              </label>
+              <input type="radio" id="rent" name="purpose" value="Rent" />
+              <label for="rent">
+                <span class="t-icon">🏠</span>
+                Rent
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" placeholder="Full name" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile" required pattern="[0-9]{10}" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email (optional)</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="propertyType">Property Type *</label>
+            <select id="propertyType" name="propertyType" required>
+              <option value="">Select type</option>
+              <option>1 BHK Flat</option>
+              <option>2 BHK Flat</option>
+              <option>3 BHK Flat</option>
+              <option>4 BHK Floor</option>
+              <option>Independent Floor</option>
+              <option>Plot</option>
+              <option>Commercial Hall / Office</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group full">
+            <label for="budget">Budget *</label>
+            <select id="budget" name="budget" required></select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group full">
+            <label for="location">Preferred Location *</label>
+            <select id="location" name="location" required>
+              <option value="">Select location</option>
+              <optgroup label="Dwarka Sectors — Delhi">
+                <option>Dwarka Sector 1</option>
+                <option>Dwarka Sector 2</option>
+                <option>Dwarka Sector 3</option>
+                <option>Dwarka Sector 4</option>
+                <option>Dwarka Sector 5</option>
+                <option>Dwarka Sector 6</option>
+                <option>Dwarka Sector 7</option>
+                <option>Dwarka Sector 8</option>
+                <option>Dwarka Sector 9</option>
+                <option>Dwarka Sector 10</option>
+                <option>Dwarka Sector 11</option>
+                <option>Dwarka Sector 12</option>
+                <option>Dwarka Sector 13</option>
+                <option>Dwarka Sector 14</option>
+                <option>Dwarka Sector 16A</option>
+                <option>Dwarka Sector 16B</option>
+                <option>Dwarka Sector 16C</option>
+                <option>Dwarka Sector 16D</option>
+                <option>Dwarka Sector 17</option>
+                <option>Dwarka Sector 18</option>
+                <option>Dwarka Sector 19</option>
+                <option>Dwarka Sector 21</option>
+                <option>Dwarka Sector 22</option>
+                <option>Dwarka Sector 23</option>
+                <option>Dwarka Sector 24</option>
+                <option>Dwarka Sector 25 (Bharthal)</option>
+                <option>Dwarka Sector 26</option>
+              </optgroup>
+              <optgroup label="Dwarka Aas-Paas (Nearby Locations)">
+                <option>Bijwasan</option>
+                <option>Pochanpur</option>
+                <option>Najafgarh</option>
+                <option>Palam</option>
+                <option>Delhi Cantt</option>
+                <option>Sector 110 (Dwarka Expressway)</option>
+                <option>Sector 111 (Dwarka Expressway)</option>
+                <option>Sector 112 (Dwarka Expressway)</option>
+                <option>Sector 113 (Dwarka Expressway)</option>
+                <option>Sector 114 (Dwarka Expressway)</option>
+                <option>Sector 115 (Dwarka Expressway)</option>
+                <option>Gurgaon / Gurugram</option>
+                <option>Dwarka Expressway</option>
+                <option>Uttam Nagar</option>
+                <option>Janakpuri</option>
+                <option>Vasant Kunj</option>
+              </optgroup>
+              <optgroup label="Other">
+                <option>Other Location (mention in message)</option>
+                <option>Not Sure — Need Guidance</option>
+              </optgroup>
+            </select>
+            <small id="autoLocationNote" class="auto-loc-note">📍 Society ke hisab se location auto-fill ho gayi hai.</small>
+          </div>
+        </div>
+
+        <!-- SOCIETY BOX -->
+        <div class="society-box" id="societyBox">
+          <div class="society-box-inner">
+            <div class="box-title">Step 2 — Society chunein (Dwarka) — DDA / CGHS / Builder</div>
+
+            <input type="text" id="societySearch" class="society-search" placeholder="🔍 Society search karein... (e.g. DDA, CGHS, Sector 17)" oninput="filterSocieties()" />
+
+            <select id="society" name="society" required onchange="onSocietySelect()">
+              <option value="">-- Society select karein --</option>
+            </select>
+
+            <div class="selected-society" id="selectedSocietyBox">
+              ✅ Selected: <strong id="selectedSocietyName"></strong>
+            </div>
+
+            <button type="button" class="back-btn" onclick="resetSocietyBox()">← Change Society</button>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group full">
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" placeholder="Tell us more about what you're looking for..."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary form-submit">Send Enquiry via WhatsApp</button>
+        <p class="form-note">🔒 Your details are safe with us. Aapko 24 hours me contact kiya jayega.</p>
+
+        <div class="form-success" id="formSuccess">
+          ✅ Aapki enquiry mil gayi hai! WhatsApp chat khul gayi hai — bas send dabayein aur main jald hi aapse contact karunga.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="contact watermark-section">
+    <div class="section-title">
+      <span class="sub">Get in Touch</span>
+      <h2>Let's Make a <span>Smart Move</span></h2>
+      <p>Dwarka Delhi me property Purchase ya Rent ke liye — aaj hi baat karein!</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="icon">📞</div>
+        <h3>Phone</h3>
+        <a href="tel:7065754848">70657 54848</a>
+      </div>
+      <div class="contact-card">
+        <div class="icon">✉️</div>
+        <h3>Email</h3>
+        <a href="mailto:dealswithdevansh@gmail.com">dealswithdevansh@gmail.com</a>
+      </div>
+      <div class="contact-card">
+        <div class="icon">📸</div>
+        <h3>Instagram</h3>
+        <a href="https://www.instagram.com/dealswithdevansh" target="_blank" rel="noopener">@dealswithdevansh</a>
+      </div>
+      <div class="contact-card">
+        <div class="icon">📍</div>
+        <h3>Location</h3>
+        <p>Dwarka, Delhi</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="logo-circle footer-logo">
+      <img src="logo.png" alt="Deals With Devansh" onerror="this.style.display='none'; this.parentNode.innerHTML='<span style=&quot;color:#d4af37;font-family:Cormorant Garamond,serif;font-weight:700;font-size:1.8rem;&quot;>DD</span>'">
+    </div>
+    <div class="footer-name">Deals With Devansh</div>
+    <div class="footer-founder">Founded by Devansh Malik</div>
+    <div class="footer-tag">Purchase &amp; Rent • Dwarka, Delhi</div>
+    <a href="mailto:dealswithdevansh@gmail.com" class="footer-email">✉️ dealswithdevansh@gmail.com</a>
+    <div class="footer-bottom">
+      © 2025 <span>Deals With Devansh</span> · Dwarka, Delhi · All Rights Reserved
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917065754848" target="_blank" rel="noopener" class="whatsapp-float" title="Chat on WhatsApp">💬</a>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('menu').classList.remove('show');
+      });
+    });
+
+    // Particles
+    const particlesContainer = document.getElementById('particles');
+    for (let i = 0; i < 18; i++) {
+      const p = document.createElement('span');
+      p.classList.add('particle');
+      p.style.left = Math.random() * 100 + '%';
+      p.style.animationDelay = Math.random() * 12 + 's';
+      p.style.animationDuration = (8 + Math.random() * 8) + 's';
+      const size = 2 + Math.random() * 3;
+      p.style.width = size + 'px';
+      p.style.height = size + 'px';
+      particlesContainer.appendChild(p);
+    }
+
+    // ============ BUDGET ============
+    const budgetSelect = document.getElementById('budget');
+    const purchaseOptions = ['Under ₹30 Lakh','₹30 L – ₹50 L','₹50 L – ₹1 Cr','₹1 Cr – ₹2 Cr','₹2 Cr – ₹5 Cr','₹5 Cr – ₹10 Cr','₹10 Cr+'];
+    const rentOptions = ['Rent: ₹10k – ₹25k','Rent: ₹25k – ₹50k','Rent: ₹50k – ₹1 Lakh','Rent: ₹1 Lakh – ₹1.5 Lakh','Rent: ₹1.5 Lakh – ₹2 Lakh','Rent: ₹2 Lakh+'];
+
+    function updateBudgetOptions() {
+      const purpose = document.querySelector('input[name="purpose"]:checked').value;
+      const options = purpose === 'Purchase' ? purchaseOptions : rentOptions;
+      budgetSelect.innerHTML = '<option value="">Select budget</option>' + options.map(o => `<option>${o}</option>`).join('');
+    }
+    document.querySelectorAll('input[name="purpose"]').forEach(r => r.addEventListener('change', updateBudgetOptions));
+    updateBudgetOptions();
+
+    // ============ SOCIETY DATA ============
+    const societyData = [];
+    const ddaSectors = ['1','2','3','4','5','6','7','8','9','10','11','12','13','14','16A','16B','16C','16D','17','18','19','21','22','23','24','25','26'];
+    ddaSectors.forEach(s => {
+      const sectorLabel = s === '25' ? 'Dwarka Sector 25 (Bharthal)' : `Dwarka Sector ${s}`;
+      societyData.push({ type: 'DDA', name: 'DDA SFS Flats', sector: sectorLabel });
+    });
+
+    const cghs = [
+      ['Brahmputra CGHS','Dwarka Sector 1'], ['Chitrakoot CGHS','Dwarka Sector 1'], ['Dwaraka CGHS','Dwarka Sector 1'], ['Ganga CGHS','Dwarka Sector 1'],
+      ['Godavari CGHS','Dwarka Sector 2'], ['Green Valley CGHS','Dwarka Sector 2'], ['Himalaya CGHS','Dwarka Sector 2'], ['Kaveri CGHS','Dwarka Sector 2'],
+      ['Krishna CGHS','Dwarka Sector 3'], ['Lotus CGHS','Dwarka Sector 3'], ['Mansarovar CGHS','Dwarka Sector 3'], ['Narmada CGHS','Dwarka Sector 3'],
+      ['Neelkanth CGHS','Dwarka Sector 4'], ['Om CGHS','Dwarka Sector 4'], ['Paradise CGHS','Dwarka Sector 4'], ['Prakash CGHS','Dwarka Sector 4'],
+      ['Rajdhani CGHS','Dwarka Sector 5'], ['Rohini CGHS','Dwarka Sector 5'], ['Saraswati CGHS','Dwarka Sector 5'], ['Shanti CGHS','Dwarka Sector 5'],
+      ['Shiv CGHS','Dwarka Sector 6'], ['Shivalik CGHS','Dwarka Sector 6'], ['Siddhartha CGHS','Dwarka Sector 6'], ['Surya CGHS','Dwarka Sector 6'],
+      ['Tulsi CGHS','Dwarka Sector 7'], ['Uttarakhand CGHS','Dwarka Sector 7'], ['Vasant CGHS','Dwarka Sector 7'], ['Vishal CGHS','Dwarka Sector 7'],
+      ['Yamuna CGHS','Dwarka Sector 8'], ['Ashoka Enclave','Dwarka Sector 8'], ['Green Park CGHS','Dwarka Sector 8'], ['Lake View CGHS','Dwarka Sector 8'],
+      ['Royal CGHS','Dwarka Sector 9'], ['Silver Oak CGHS','Dwarka Sector 9'], ['Golden CGHS','Dwarka Sector 9'], ['Palm Grove CGHS','Dwarka Sector 9'],
+      ['Sunrise CGHS','Dwarka Sector 10'], ['Moonlight CGHS','Dwarka Sector 10'], ['Star CGHS','Dwarka Sector 10'], ['Harmony CGHS','Dwarka Sector 10'],
+      ['Peace CGHS','Dwarka Sector 11'], ['Joy CGHS','Dwarka Sector 11'], ['Bliss CGHS','Dwarka Sector 11'], ['Grace CGHS','Dwarka Sector 11'],
+      ['Metro CGHS','Dwarka Sector 12'], ['City CGHS','Dwarka Sector 12'], ['Urban CGHS','Dwarka Sector 12'], ['Prime CGHS','Dwarka Sector 12'],
+      ['Elite CGHS','Dwarka Sector 13'], ['Crown CGHS','Dwarka Sector 13'], ['Regal CGHS','Dwarka Sector 13'], ['Imperial CGHS','Dwarka Sector 13'],
+      ['Diamond CGHS','Dwarka Sector 14'], ['Platinum CGHS','Dwarka Sector 14'], ['Pearl CGHS','Dwarka Sector 14'], ['Ruby CGHS','Dwarka Sector 14'],
+      ['Sapphire CGHS','Dwarka Sector 16A'], ['Emerald CGHS','Dwarka Sector 16A'], ['Topaz CGHS','Dwarka Sector 16A'],
+      ['Opal CGHS','Dwarka Sector 16B'], ['Coral CGHS','Dwarka Sector 16B'], ['Amber CGHS','Dwarka Sector 16B'],
+      ['Jade CGHS','Dwarka Sector 16C'], ['Ivory CGHS','Dwarka Sector 16C'], ['Crystal CGHS','Dwarka Sector 16C'],
+      ['Bronze CGHS','Dwarka Sector 16D'], ['Copper CGHS','Dwarka Sector 16D'], ['Silver CGHS','Dwarka Sector 16D'],
+      ['Sector 17 CGHS','Dwarka Sector 17'], ['Sector 18 CGHS','Dwarka Sector 18'], ['Green Heights CGHS','Dwarka Sector 18'],
+      ['Sector 19 CGHS','Dwarka Sector 19'], ['Sector 21 CGHS','Dwarka Sector 21'], ['Airport View CGHS','Dwarka Sector 21'],
+      ['Sector 22 CGHS','Dwarka Sector 22'], ['Sector 23 CGHS','Dwarka Sector 23'], ['Family CGHS','Dwarka Sector 23'],
+      ['Sector 24 CGHS','Dwarka Sector 24'], ['Park View CGHS','Dwarka Sector 24'], ['Sector 25 CGHS','Dwarka Sector 25 (Bharthal)'],
+      ['Sector 26 CGHS','Dwarka Sector 26']
+    ];
+    cghs.forEach(([name, sector]) => societyData.push({ type: 'CGHS', name, sector }));
+
+    const builders = [
+      ['Spine Enclave','Dwarka Sector 17'], ['Bharthal Residences','Dwarka Sector 25 (Bharthal)'],
+      ['Dwarka Expressway Residences','Dwarka Expressway'], ['Premium Builder Floors','Dwarka Sector 13'],
+      ['Luxury Floors','Dwarka Sector 19'], ['Premium Floors','Dwarka Sector 22'],
+      ['Residential Floors','Dwarka Sector 10'], ['Residential Floors','Dwarka Sector 16B'],
+      ['Independent Floors','Dwarka Sector 21'], ['Premium Floors','Dwarka Sector 12']
+    ];
+    builders.forEach(([name, sector]) => societyData.push({ type: 'Builder', name, sector }));
+
+    function populateSocieties() {
+      const select = document.getElementById('society');
+      select.innerHTML = '<option value="">-- Society select karein --</option>';
+      const groups = { DDA: 'DDA Societies — Sector-wise', CGHS: 'CGHS Societies — Sector-wise', Builder: 'Builder / Premium Societies' };
+      Object.keys(groups).forEach(type => {
+        const items = societyData.filter(s => s.type === type);
+        if (!items.length) return;
+        const optgroup = document.createElement('optgroup');
+        optgroup.label = groups[type];
+        items.forEach(item => {
+          const opt = document.createElement('option');
+          opt.value = `${item.type} | ${item.sector} | ${item.name}`;
+          opt.textContent = `${item.type} — ${item.sector} — ${item.name}`;
+          opt.dataset.sector = item.sector;
+          optgroup.appendChild(opt);
+        });
+        select.appendChild(optgroup);
+      });
+      const otherGroup = document.createElement('optgroup');
+      otherGroup.label = 'Other';
+      ['Other Society (mention in message)', 'Not Sure — Need Guidance'].forEach(name => {
+        const opt = document.createElement('option');
+        opt.value = `Other | Dwarka | ${name}`;
+        opt.textContent = `Other — Dwarka — ${name}`;
+        opt.dataset.sector = 'Dwarka';
+        otherGroup.appendChild(opt);
+      });
+      select.appendChild(otherGroup);
+    }
+    populateSocieties();
+
+    function filterSocieties() {
+      const search = document.getElementById('societySearch').value.toLowerCase();
+      const select = document.getElementById('society');
+      const options = select.querySelectorAll('option');
+      const groups = select.querySelectorAll('optgroup');
+      options.forEach(opt => {
+        if (opt.value === '') { opt.style.display = ''; return; }
+        const match = opt.textContent.toLowerCase().includes(search);
+        opt.style.display = match ? '' : 'none';
+        opt.disabled = !match;
+      });
+      groups.forEach(group => {
+        const visibleOpts = Array.from(group.querySelectorAll('option')).filter(o => o.style.display !== 'none');
+        group.style.display = visibleOpts.length > 0 ? '' : 'none';
+      });
+    }
+
+    function onSocietySelect() {
+      const select = document.getElementById('society');
+      const selectedOpt = select.options[select.selectedIndex];
+      const val = select.value;
+      const selectedBox = document.getElementById('selectedSocietyBox');
+      const nameSpan = document.getElementById('selectedSocietyName');
+      const autoNote = document.getElementById('autoLocationNote');
+
+      if (val && selectedOpt) {
+        const sector = selectedOpt.dataset.sector || '';
+        nameSpan.textContent = selectedOpt.textContent;
+        selectedBox.classList.add('show');
+
+        const loc = document.getElementById('location');
+        if (sector) {
+          let match = Array.from(loc.options).find(o => o.value === sector);
+          if (!match) match = Array.from(loc.options).find(o => o.textContent.includes(sector));
+          if (match) { loc.value = match.value; autoNote.classList.add('show'); }
+          else { autoNote.classList.remove('show'); }
+        }
+      } else {
+        selectedBox.classList.remove('show');
+        autoNote.classList.remove('show');
+      }
+    }
+
+    function resetSocietyBox() {
+      document.getElementById('society').value = '';
+      document.getElementById('selectedSocietyBox').classList.remove('show');
+      document.getElementById('societySearch').value = '';
+      document.getElementById('autoLocationNote').classList.remove('show');
+      filterSocieties();
+    }
+
+    // ============ FORM SUBMIT → WHATSAPP ONLY ============
+    document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const successBox = document.getElementById('formSuccess');
+      successBox.classList.remove('show');
+
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const purpose = document.querySelector('input[name="purpose"]:checked').value;
+      const propertyType = document.getElementById('propertyType').value;
+      const budget = document.getElementById('budget').value;
+      const location = document.getElementById('location').value;
+      const society = document.getElementById('society').value;
+      const message = document.getElementById('message').value.trim();
+
+      if (!society) { alert('Kripya society select karein!'); return; }
+
+      let text = `*New Property Enquiry*%0A%0A`;
+      text += `👤 *Name:* ${name}%0A`;
+      text += `📞 *Phone:* ${phone}%0A`;
+      if (email) text += `✉️ *Email:* ${email}%0A`;
+      text += `🎯 *Purpose:* ${purpose}%0A`;
+      text += `🏠 *Property Type:* ${propertyType}%0A`;
+      text += `💰 *Budget:* ${budget}%0A`;
+      text += `📍 *Location:* ${location}%0A`;
+      text += `🏢 *Society:* ${society}%0A`;
+      if (message) text += `📝 *Message:* ${message}%0A`;
+      text += `%0A— Sent from Deals With Devansh website`;
+
+      const waUrl = `https://wa.me/917065754848?text=${text}`;
+      window.open(waUrl, '_blank');
+
+      successBox.classList.add('show');
+
+      setTimeout(() => {
+        this.reset();
+        resetSocietyBox();
+        updateBudgetOptions();
+      }, 2000);
+    });
+  </script>
+
+</body>
+</html>
